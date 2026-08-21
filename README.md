@@ -1,6 +1,6 @@
 # 🔥 Trends Hub
 
-[![smithery badge](https://smithery.ai/badge/@baranwang/mcp-trends-hub)](https://smithery.ai/server/@baranwang/mcp-trends-hub)
+[![Listed on Skillselion](https://skillselion.com/badge/mcp/tool/io.github.baranwang/mcp-trends-hub.svg)](https://skillselion.com/mcp/tool/io.github.baranwang/mcp-trends-hub)
 [![NPM Version](https://img.shields.io/npm/v/mcp-trends-hub)](https://www.npmjs.com/package/mcp-trends-hub)
 ![NPM License](https://img.shields.io/npm/l/mcp-trends-hub)
 
